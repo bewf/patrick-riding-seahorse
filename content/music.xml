@@ -1,0 +1,3 @@
+<music root="audio/">
+    <track name="Patrick Seahorse Song" path="seahorse song.ogg" loop="true" />
+</music>

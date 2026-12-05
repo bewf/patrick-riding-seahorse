@@ -1,0 +1,71 @@
+<AnimatedActor>
+    <Info CreatedBy="claude" CreatedOn="27.07.2026" Fps="30" Version="1"/>
+    <Content>
+        <Spritesheets>
+            <Spritesheet Id="0" Path="patrick.png"/>
+        </Spritesheets>
+        <Layers>
+            <Layer Id="0" Name="patrick" SpritesheetId="0"/>
+        </Layers>
+        <Nulls/>
+        <Events/>
+    </Content>
+    <Animations DefaultAnimation="Idle">
+        <Animation Name="Idle" FrameNum="17" Loop="true">
+            <RootAnimation>
+                <Frame XPosition="0" YPosition="0" Delay="17" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+            </RootAnimation>
+            <LayerAnimations>
+                <LayerAnimation LayerId="0" Visible="true">
+                    <Frame XPivot="117" YPivot="256" XCrop="0" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="235" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="470" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="705" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="940" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="1175" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="1410" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="1645" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="1880" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="2115" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="2350" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="2585" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="2820" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="3055" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="3290" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="3525" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="3760" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="22" YScale="22" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+            </LayerAnimations>
+            <NullAnimations/>
+            <Triggers/>
+        </Animation>
+        <Animation Name="Idle_Giant" FrameNum="17" Loop="true">
+            <RootAnimation>
+                <Frame XPosition="0" YPosition="0" Delay="17" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+            </RootAnimation>
+            <LayerAnimations>
+                <LayerAnimation LayerId="0" Visible="true">
+                    <Frame XPivot="117" YPivot="256" XCrop="0" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="235" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="470" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="705" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="940" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="1175" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="1410" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="1645" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="1880" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="2115" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="2350" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="2585" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="2820" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="3055" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="3290" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="3525" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                    <Frame XPivot="117" YPivot="256" XCrop="3760" YCrop="0" Width="235" Height="256" XPosition="0" YPosition="0" Delay="1" Visible="true" XScale="100" YScale="100" RedTint="255" GreenTint="255" BlueTint="255" AlphaTint="255" RedOffset="0" GreenOffset="0" BlueOffset="0" Rotation="0" Interpolated="false"/>
+                </LayerAnimation>
+            </LayerAnimations>
+            <NullAnimations/>
+            <Triggers/>
+        </Animation>
+    </Animations>
+</AnimatedActor>
